@@ -1,0 +1,36 @@
+{
+  "pitch": {
+    "line": "A calm, elegant portrait made here in Venice, delivered privately by email.",
+    "images": [
+      "assets/portfolio/portrait-1.svg",
+      "assets/portfolio/portrait-2.svg",
+      "assets/portfolio/portrait-3.svg",
+      "assets/portfolio/portrait-4.svg",
+      "assets/portfolio/portrait-5.svg",
+      "assets/portfolio/portrait-6.svg"
+    ]
+  },
+  "storyPrompt": "What should this portrait remember about today?",
+  "deliveryTimeline": {
+    "en": "You will receive a private gallery link by email after editing.",
+    "it": "Riceverai via email un link privato alla galleria dopo la post-produzione."
+  },
+  "release": {
+    "summary": {
+      "en": "You choose exactly how the portrait may be used. You can decline any use. Signing only confirms the checked permissions.",
+      "it": "Scegli esattamente come il ritratto puo essere usato. Puoi rifiutare qualsiasi uso. La firma conferma solo i permessi selezionati."
+    },
+    "privacy": {
+      "en": "Privacy notice: your contact details, release, verification photo, quote, audio, and portrait delivery records are stored to manage consent and delivery. You may request export or erasure.",
+      "it": "Informativa privacy: contatti, liberatoria, foto di verifica, citazione, audio e consegna sono conservati per gestire consenso e consegna. Puoi richiedere esportazione o cancellazione."
+    },
+    "legalText": {
+      "en": "Placeholder legal release text for development only. Final lawyer-approved terms will be loaded from configuration before production use.",
+      "it": "Testo legale provvisorio solo per sviluppo. I termini finali approvati da un avvocato saranno caricati dalla configurazione prima dell'uso in produzione."
+    }
+  },
+  "emailTemplates": {
+    "releaseSubject": "Your Venice portrait release",
+    "deliverySubject": "Your Venice portrait gallery"
+  }
+}
